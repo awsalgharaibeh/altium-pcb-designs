@@ -1,8 +1,14 @@
-# Altium Designer PCBs
+# 🔌 PCB Designs in Altium Designer
 
-| Folder | Contents |
+![Altium](https://img.shields.io/badge/EDA-Altium_Designer-gold)
+
+| Board | Files |
 |---|---|
-| `arduino-mega-pro-shield/` | Schematic, PCB layout and libraries for an Arduino Mega Pro shield |
-| `ir-sensor-board/` | Schematic, PCB layout and libraries for an IR sensor board |
+| **Arduino Mega Pro shield** (`arduino-mega-pro-shield/`) | Schematic, PCB layout, symbol and footprint libraries |
+| **IR sensor board** (`ir-sensor-board/`) | Schematic, PCB layout, symbol and footprint libraries |
 
-Design files from my Altium Designer work. Project files may need their document paths re-linked after cloning.
+## Opening a design
+Open the `.PrjPcb` file in Altium Designer. Document paths may need re-linking after cloning.
+
+## Coming next
+Board renders and schematic exports.
